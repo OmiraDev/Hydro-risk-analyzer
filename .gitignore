@@ -1,0 +1,55 @@
+# Node.js dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Research datasets
+datasets/raw/*
+datasets/processed/*
+datasets/synthetic/*
+
+!datasets/raw/.gitkeep
+!datasets/processed/.gitkeep
+!datasets/synthetic/.gitkeep
+
+# Machine learning models
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
